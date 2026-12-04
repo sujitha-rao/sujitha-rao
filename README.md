@@ -2,7 +2,7 @@
 
 <!-- Animated typing SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=43B89C&center=true&vCenter=true&width=600&lines=9%2B+Years+of+Enterprise+Engineering+%F0%9F%9A%80;SAP+BTP+%7C+AWS+%7C+Kubernetes+Expert+%E2%98%81%EF%B8%8F;Building+Systems+That+Process+2M%2B+Records%2FHr+%F0%9F%94%A5;Georgia+Tech+MS+CS+Candidate+%F0%9F%8E%93;IBM+Certified+AI+Developer+%F0%9F%A4%96" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=43B89C&center=true&vCenter=true&width=600&lines=9%2B+Years+of+Enterprise+Engineering+%F0%9F%9A%80;Building+Multi-Agent+%26+RAG+Applications+%F0%9F%A4%96;Java+%7C+AWS+%7C+Kubernetes+%7C+SAP+BTP+%E2%98%81%EF%B8%8F;2M%2B+Records%2FHr+on+AWS+%F0%9F%94%A5;Georgia+Tech+MS+CS+Candidate+%F0%9F%8E%93" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -27,8 +27,10 @@ education:
   - MS Computer Science @ Georgia Tech (Expected Fall 2027)
   - BTech Computer Science @ Govt. Model Engineering College (GPA: 3.9/4.0)
 experience: 9+ years in enterprise software engineering
+currently: Building multi-agent and RAG applications with Claude, LangChain, LlamaIndex and CrewAI
 focus_areas:
-  - Cloud-Native Architecture (AWS, SAP BTP, Kubernetes)
+  - Agentic AI & LLMOps (Claude, LangChain, LlamaIndex, CrewAI, LangSmith, Arize)
+  - Cloud-Native Architecture (AWS, Kubernetes, Docker, SAP BTP)
   - Event-Driven Systems (Apache Kafka, Spring Boot)
   - SAP Ecosystem (Concur, SuccessFactors, S/4HANA)
 ```
@@ -39,10 +41,10 @@ focus_areas:
 
 <div align="center">
 
-| 🏗️ Scale | ⚡ Reliability | 👥 Users | 🎯 Quality |
+| 🏗️ Scale | ⚡ Reliability | 🤖 AI | 🎯 Quality |
 |:---:|:---:|:---:|:---:|
-| **2M+ records/hr** | **40 percent improvement** | **100+ enterprise clients** | **35% fewer defects** |
-| Data pipeline architecture | System reliability boost | Feedback incorporated | Via JUnit/Mockito frameworks |
+| **2M+ records/hr** | **40% improvement** | **4 agentic AI projects** | **35% fewer defects** |
+| Data pipeline on AWS (SAP Concur) | Subscription reliability | Multi-agent, RAG and coding agents | Via JUnit/Mockito frameworks |
 
 </div>
 
@@ -57,9 +59,9 @@ focus_areas:
 [Unisys]           [SAP SuccessFactors]         [SAP Concur]    [GT MS CS]
 Jul'15–Mar'20      Mar'20–Jul'22                Aug'22–May'24   In Progress
   │                      │                           │
-OpenJDK Integration  SAP BTP + Cloud Foundry    Kafka Pipelines
-React.js POCs        HCM + S/4HANA APIs         Kubernetes (EKS)
-SSL/Java Suite       Employee Central            CI/CD + Security
+OpenJDK Integration  SAP BTP + Cloud Foundry    AWS Data Pipelines
+React.js POCs        HCM + S/4HANA APIs         Docker + K8s + Helm
+SSL/Java Suite       Employee Central            CI/CD + SAP Joule
 ```
 
 ---
@@ -67,6 +69,16 @@ SSL/Java Suite       Employee Central            CI/CD + Security
 ## 🛠️ Tech Stack
 
 <div align="center">
+
+### 🤖 Generative AI & Agents
+![Claude](https://img.shields.io/badge/Claude%20(Anthropic%20API)-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-RAG-8B5CF6?style=flat-square)
+![CrewAI](https://img.shields.io/badge/CrewAI-Multi--Agent-FF5A50?style=flat-square)
+![Gemini CLI](https://img.shields.io/badge/Gemini%20CLI-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-Tracing-1C3C3C?style=flat-square)
+![Arize](https://img.shields.io/badge/Arize%20Phoenix%20%26%20AX-Evals-5B21B6?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 
 ### ☁️ Cloud & Infrastructure
 ![AWS](https://img.shields.io/badge/AWS-Expert-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
@@ -111,15 +123,16 @@ SSL/Java Suite       Employee Central            CI/CD + Security
 
 <div align="center">
 
-| 🤖 AI | ⚙️ DevOps | 🧠 GenAI |
-|:---:|:---:|:---:|
-| **IBM Certified AI Developer** | **DevOps Professional** | **Gen AI for Software Dev** |
-| IBM | PagerDuty | DeepLearning.AI |
+| 🏛️ SAP | 🤖 AI | ⚙️ DevOps | 🧠 GenAI |
+|:---:|:---:|:---:|:---:|
+| **Certified Solution Architect – SAP BTP** | **IBM Certified AI Developer** | **DevOps Professional** | **Gen AI for Software Dev** |
+| SAP · 2026 | IBM · 2025 | PagerDuty · 2025 | DeepLearning.AI · 2025 |
 
 </div>
 
 ### 🏅 Recognition Wall
 
+> 🏆 **Georgia Tech Spring 2026 Project Showcase Winner** — Georgia Tech  
 > 🏅 **SAP Quarterly Thank Award 2022** — SAP  
 > 🌟 **SAP Covid Recognition 2021** — SAP  
 > 🥈 **Silver Recognition Award 2020** — Unisys  
@@ -127,10 +140,22 @@ SSL/Java Suite       Employee Central            CI/CD + Security
 
 ---
 
-## 📌 Featured Projects
+## 🤖 AI Projects
+
+| Project | What it does | Links |
+|---|---|---|
+| **LangChain Multi-Agent Assistant + LlamaIndex RAG** | Claude Sonnet supervisor routes questions to Claude Haiku specialists for email validation, web search and policy Q&A over a RAG knowledge base; traced with LangSmith | [Notebook](https://colab.research.google.com/drive/1hGo34Du2HsN2XgvPEtTs7B4Uwakk5s1m?usp=sharing) |
+| **CrewAI LinkedIn Content Agent** | Claude-powered agent researches a topic and drafts a LinkedIn post, with human-in-the-loop review, deployed as a bearer-token API | [Portfolio](https://sujitha-rao.github.io/Portfolio/#projects) |
+| **Issue-to-PR Software Factory** | Label a GitHub issue and Claude Code or Gemini CLI agents open a pull request from a sandbox; CodeRabbit and a human review it | [Sample PR](https://github.com/sujitha-rao/Boarding-Pass-ReImagined/pull/13) |
+| **Router & Planning Agents with Evaluation** | LinkedIn Learning course project adapted to Claude: routing accuracy 70% → 80%, BM25 SOP recall 54% → 76% | [Router](https://colab.research.google.com/drive/1I80ckU9ryfHVUfMqEMP7iolERSTk8-jI?usp=sharing) · [Planning](https://colab.research.google.com/drive/16I9Fgz62zVEBEtFM6Exx8QkMmLCkLsoP?usp=sharing) |
+
+---
+
+## 📌 Featured Repositories
 
 <div align="center">
 
+[![RAG Eval](https://github-readme-stats.vercel.app/api/pin/?username=sujitha-rao&repo=RAG-Eval&theme=react&hide_border=true&bg_color=0d1117&title_color=43B89C)](https://github.com/sujitha-rao/RAG-Eval)
 [![Boarding Pass ReImagined](https://github-readme-stats.vercel.app/api/pin/?username=sujitha-rao&repo=Boarding-Pass-ReImagined&theme=react&hide_border=true&bg_color=0d1117&title_color=43B89C)](https://github.com/sujitha-rao/Boarding-Pass-ReImagined)
 [![Enron Market Manipulation](https://github-readme-stats.vercel.app/api/pin/?username=sujitha-rao&repo=Enron-market-manipulation&theme=react&hide_border=true&bg_color=0d1117&title_color=43B89C)](https://github.com/sujitha-rao/Enron-market-manipulation)
 [![Portfolio](https://github-readme-stats.vercel.app/api/pin/?username=sujitha-rao&repo=Portfolio&theme=react&hide_border=true&bg_color=0d1117&title_color=43B89C)](https://github.com/sujitha-rao/Portfolio)
