@@ -159,6 +159,7 @@ SSL/Java Suite       Employee Central            CI/CD + SAP Joule
 [![Boarding Pass ReImagined](https://github-readme-stats.vercel.app/api/pin/?username=sujitha-rao&repo=Boarding-Pass-ReImagined&theme=react&hide_border=true&bg_color=0d1117&title_color=43B89C)](https://github.com/sujitha-rao/Boarding-Pass-ReImagined)
 [![Enron Market Manipulation](https://github-readme-stats.vercel.app/api/pin/?username=sujitha-rao&repo=Enron-market-manipulation&theme=react&hide_border=true&bg_color=0d1117&title_color=43B89C)](https://github.com/sujitha-rao/Enron-market-manipulation)
 [![Instagram Data Profile](https://github-readme-stats.vercel.app/api/pin/?username=sujitha-rao&repo=Instagram-Data-Profile&theme=react&hide_border=true&bg_color=0d1117&title_color=43B89C)](https://github.com/sujitha-rao/Instagram-Data-Profile)
+[![Wikipedia Toxicity Analysis](https://github-readme-stats.vercel.app/api/pin/?username=sujitha-rao&repo=Wikipedia-Toxicity-Analysis&theme=react&hide_border=true&bg_color=0d1117&title_color=43B89C)](https://github.com/sujitha-rao/Wikipedia-Toxicity-Analysis)
 [![Portfolio](https://github-readme-stats.vercel.app/api/pin/?username=sujitha-rao&repo=Portfolio&theme=react&hide_border=true&bg_color=0d1117&title_color=43B89C)](https://github.com/sujitha-rao/Portfolio)
 
 </div>
