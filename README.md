@@ -147,7 +147,7 @@ SSL/Java Suite       Employee Central            CI/CD + SAP Joule
 | **LangChain Multi-Agent Assistant + LlamaIndex RAG** | Claude Sonnet supervisor routes questions to Claude Haiku specialists for email validation, web search and policy Q&A over a RAG knowledge base; traced with LangSmith | [Notebook](https://colab.research.google.com/drive/1hGo34Du2HsN2XgvPEtTs7B4Uwakk5s1m?usp=sharing) |
 | **CrewAI LinkedIn Content Agent** | Claude-powered agent researches a topic and drafts a LinkedIn post, with human-in-the-loop review, deployed as a bearer-token API | [Portfolio](https://sujitha-rao.github.io/Portfolio/#projects) |
 | **Issue-to-PR Software Factory** | Label a GitHub issue and Claude Code or Gemini CLI agents open a pull request from a sandbox; CodeRabbit and a human review it | [Sample PR](https://github.com/sujitha-rao/Boarding-Pass-ReImagined/pull/13) |
-| **Router & Planning Agents with Evaluation** | LinkedIn Learning course project adapted to Claude: routing accuracy 70% → 80%, BM25 SOP recall 54% → 76% | [Router](https://colab.research.google.com/drive/1I80ckU9ryfHVUfMqEMP7iolERSTk8-jI?usp=sharing) · [Planning](https://colab.research.google.com/drive/16I9Fgz62zVEBEtFM6Exx8QkMmLCkLsoP?usp=sharing) |
+| **Router & Planning Agents with Evaluation** | LinkedIn Learning course project adapted to Claude: routing accuracy 70% → 80%, BM25 SOP recall 54% → 76% | [Router](https://colab.research.google.com/drive/1I80ckU9ryfHVUfMqEMP7iolERSTk8-jI?usp=sharing) · [Planning](https://colab.research.google.com/drive/16I9Fgz62zVEBEtFM6Exx8QkMmLCkLsoP?usp=sharing) · [Repo](https://github.com/sujitha-rao/Agentic-AI-Router-and-Planning-Agents) |
 
 ---
 
@@ -160,6 +160,7 @@ SSL/Java Suite       Employee Central            CI/CD + SAP Joule
 [![Enron Market Manipulation](https://github-readme-stats.vercel.app/api/pin/?username=sujitha-rao&repo=Enron-market-manipulation&theme=react&hide_border=true&bg_color=0d1117&title_color=43B89C)](https://github.com/sujitha-rao/Enron-market-manipulation)
 [![Instagram Data Profile](https://github-readme-stats.vercel.app/api/pin/?username=sujitha-rao&repo=Instagram-Data-Profile&theme=react&hide_border=true&bg_color=0d1117&title_color=43B89C)](https://github.com/sujitha-rao/Instagram-Data-Profile)
 [![Wikipedia Toxicity Analysis](https://github-readme-stats.vercel.app/api/pin/?username=sujitha-rao&repo=Wikipedia-Toxicity-Analysis&theme=react&hide_border=true&bg_color=0d1117&title_color=43B89C)](https://github.com/sujitha-rao/Wikipedia-Toxicity-Analysis)
+[![Router and Planning Agents](https://github-readme-stats.vercel.app/api/pin/?username=sujitha-rao&repo=Agentic-AI-Router-and-Planning-Agents&theme=react&hide_border=true&bg_color=0d1117&title_color=43B89C)](https://github.com/sujitha-rao/Agentic-AI-Router-and-Planning-Agents)
 [![Portfolio](https://github-readme-stats.vercel.app/api/pin/?username=sujitha-rao&repo=Portfolio&theme=react&hide_border=true&bg_color=0d1117&title_color=43B89C)](https://github.com/sujitha-rao/Portfolio)
 
 </div>
