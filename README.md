@@ -1,10 +1,12 @@
-# Hi, I'm Sujitha Suresh Rao
+<h1><picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" width="100%" alt="Sujitha Suresh Rao. I build AI agents and RAG systems, then measure whether they work."></picture></h1>
 
-**Senior software engineer (Java, AWS, SAP), now building AI agents and RAG systems, and measuring whether they work.**
+From 2015 to 2024 I built enterprise software at SAP Concur, SAP SuccessFactors and Unisys. I'm now a part-time MS Computer Science student at Georgia Tech, based in Atlanta and **open to new roles**.
 
-From 2015 to 2024 I built enterprise software at SAP Concur, SAP SuccessFactors and Unisys, including an AWS pipeline that ingests over 2 million records an hour. I'm now a part-time MS Computer Science student at Georgia Tech, based in Atlanta and open to new roles.
-
-[LinkedIn](https://www.linkedin.com/in/sujitha-rao/) · [Portfolio](https://sujitha-rao.github.io/Portfolio/) · [Email](mailto:sujitharao93@gmail.com) · [Certifications](https://www.credly.com/users/sujitha-suresh-rao) · [LeetCode](https://leetcode.com/u/sujitharao93/)
+<a href="https://sujitha-rao.github.io/Portfolio/"><img src="assets/btn-portfolio.svg" height="42" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/sujitha-rao/"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>
+<a href="mailto:sujitharao93@gmail.com"><img src="assets/btn-email.svg" height="42" alt="Email"></a>
+<a href="https://www.credly.com/users/sujitha-suresh-rao"><img src="assets/btn-certifications.svg" height="42" alt="Certifications"></a>
+<a href="https://leetcode.com/u/sujitharao93/"><img src="assets/btn-leetcode.svg" height="42" alt="LeetCode"></a>
 
 ## Featured project: Nora Knows
 
@@ -18,21 +20,21 @@ From 2015 to 2024 I built enterprise software at SAP Concur, SAP SuccessFactors 
 
 `Python` `FastAPI` `LangGraph` `React` `TypeScript` `OpenAI` `MCP` `Docker`
 
-## More AI projects
+## More projects
 
-| Project | What it does | Built with |
-|---|---|---|
-| **[RAG-Eval](https://github.com/sujitha-rao/RAG-Eval)** | Measures how chunking, search method and reranking change RAG quality and speed. On climate reports, plain keyword search matched or beat vector search and reranking ([experiments](https://github.com/sujitha-rao/RAG-Eval/blob/HEAD/EXPERIMENTS.md)). | Python, Claude, Chroma, BM25 |
-| **[Finn, airport lost and found](https://github.com/sujitha-rao/lost-found-demo)** | Chat agent that finds a lost item, verifies the owner and books a pickup. Prototype with sample data. [Live demo](https://sujitha-rao.github.io/lost-found-demo/) | Retell AI, Apps Script, Cal.com |
-| **Issue-to-PR software factory** | Turns a labelled GitHub issue into a pull request written by a coding agent in a sandbox, then reviewed by CodeRabbit and a human. [Sample PR](https://github.com/sujitha-rao/Boarding-Pass-ReImagined/pull/13) | GitHub Actions, Claude Code, Gemini CLI, Upstash Box |
-| **Multi-agent assistant with RAG** | A supervisor agent routes questions to specialists for email validation, web search and policy Q&A. [Notebook](https://colab.research.google.com/drive/1hGo34Du2HsN2XgvPEtTs7B4Uwakk5s1m?usp=sharing) | LangChain, LlamaIndex, Claude, LangSmith |
-| **[Router and planning agents](https://github.com/sujitha-rao/Agentic-AI-Router-and-Planning-Agents)** | Course project adapted to Claude. Fixes based on error analysis raised routing accuracy from 70% to 80% (30 cases) and retrieval recall from 54% to 76% (22 cases). | Claude, BM25, Arize Phoenix |
+<a href="https://github.com/sujitha-rao/RAG-Eval"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rag-eval-dark.svg"><img src="assets/card-rag-eval-light.svg" width="410" alt="RAG-Eval. Tests how search method, chunking and reranking change RAG results. Recall@5 on climate reports, 38 questions."></picture></a>
+<a href="https://github.com/sujitha-rao/lost-found-demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-finn-dark.svg"><img src="assets/card-finn-light.svg" width="410" alt="Finn, airport lost and found. A chat agent that finds a lost item, checks the owner and books a pickup. Retell AI, Apps Script, Cal.com."></picture></a>
+<a href="https://github.com/sujitha-rao/Boarding-Pass-ReImagined/pull/13"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-factory-dark.svg"><img src="assets/card-factory-light.svg" width="410" alt="Issue-to-PR software factory. Coding agents turn a labelled GitHub issue into a pull request in a sandbox. GitHub Actions, Claude Code, Gemini CLI."></picture></a>
+<a href="https://colab.research.google.com/drive/1hGo34Du2HsN2XgvPEtTs7B4Uwakk5s1m?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-multi-agent-dark.svg"><img src="assets/card-multi-agent-light.svg" width="410" alt="Multi-agent assistant with RAG. A supervisor sends each question to the right specialist agent. LangChain, LlamaIndex, Claude, LangSmith."></picture></a>
+<a href="https://github.com/sujitha-rao/Agentic-AI-Router-and-Planning-Agents"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-router-dark.svg"><img src="assets/card-router-light.svg" width="410" alt="Router and planning agents. A course project adapted to Claude and improved through error analysis. Claude, BM25, Arize Phoenix."></picture></a>
+<a href="https://github.com/sujitha-rao/Enron-market-manipulation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-enron-dark.svg"><img src="assets/card-enron-light.svg" width="410" alt="Enron market manipulation. A 15-stage NLP pipeline, checked against FERC and DOJ records. Georgia Tech, team of four."></picture></a>
+
+**Try them:** [Finn live demo](https://sujitha-rao.github.io/lost-found-demo/) · [Boarding pass prototype](https://sujitha-rao.github.io/Boarding-Pass-ReImagined/) · [RAG-Eval experiments](https://github.com/sujitha-rao/RAG-Eval/blob/HEAD/EXPERIMENTS.md)
 
 <details>
-<summary><b>Georgia Tech data and design projects</b></summary>
+<summary><b>More Georgia Tech projects</b></summary>
 <br>
 
-- **[Enron market manipulation](https://github.com/sujitha-rao/Enron-market-manipulation)** (team of four): a 15-stage NLP pipeline that narrows 843,222 emails to 6 candidates, checked against FERC and DOJ records.
 - **[Boarding Pass Reimagined](https://github.com/sujitha-rao/Boarding-Pass-ReImagined)**: a boarding pass that adapts to each stage of the airport, shaped by three user surveys. [Live prototype](https://sujitha-rao.github.io/Boarding-Pass-ReImagined/)
 - **[Wikipedia toxicity analysis](https://github.com/sujitha-rao/Wikipedia-Toxicity-Analysis)**: how toxicity scores relate to identity mentions in 76,000 comments.
 - **[Instagram ad-targeting audit](https://github.com/sujitha-rao/Instagram-Data-Profile)**: how well 323 matched advertisers fit one real profile.
