@@ -1,14 +1,14 @@
-<h1><picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" width="100%" alt="Sujitha Suresh Rao. I build AI agents and RAG systems, then measure whether they work."></picture></h1>
+<picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" width="100%" alt="Boarding pass for Sujitha Suresh Rao, senior software engineer in Atlanta. From Java: enterprise systems at SAP and Unisys. To AI: agents and RAG systems. MS Computer Science at Georgia Tech, arriving Fall 2027. Status: open to new roles."></picture>
 
-From 2015 to 2024 I built enterprise software at SAP Concur, SAP SuccessFactors and Unisys. I'm now a part-time MS Computer Science student at Georgia Tech, based in Atlanta and **open to new roles**.
+I'm a senior software engineer who builds AI agents and RAG systems. From 2015 to 2024 I built enterprise software at SAP Concur, SAP SuccessFactors and Unisys. I'm now a part-time MS Computer Science student at Georgia Tech, based in Atlanta and **open to new roles**.
 
-<a href="https://sujitha-rao.github.io/Portfolio/"><img src="assets/btn-portfolio.svg" height="42" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/sujitha-rao/"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>
-<a href="mailto:sujitharao93@gmail.com"><img src="assets/btn-email.svg" height="42" alt="Email"></a>
-<a href="https://www.credly.com/users/sujitha-suresh-rao"><img src="assets/btn-certifications.svg" height="42" alt="Certifications"></a>
-<a href="https://leetcode.com/u/sujitharao93/"><img src="assets/btn-leetcode.svg" height="42" alt="LeetCode"></a>
+<a href="https://sujitha-rao.github.io/Portfolio/"><img src="assets/tag-portfolio.svg" height="44" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/sujitha-rao/"><img src="assets/tag-linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="mailto:sujitharao93@gmail.com"><img src="assets/tag-email.svg" height="44" alt="Email"></a>
+<a href="https://www.credly.com/users/sujitha-suresh-rao"><img src="assets/tag-certifications.svg" height="44" alt="Certifications"></a>
+<a href="https://leetcode.com/u/sujitharao93/"><img src="assets/tag-leetcode.svg" height="44" alt="LeetCode"></a>
 
-## Featured project: Nora Knows
+<h3><img src="assets/sign-featured.svg" width="480" alt="Nora Knows"></h3>
 
 [![Someone asks Nora how to get a ride to the doctor. Her answer appears with numbered markers, and the matching sentences are highlighted in the handbook beside it.](https://raw.githubusercontent.com/sujitha-rao/Nora-Knows/main/docs/images/ask.gif)](https://github.com/sujitha-rao/Nora-Knows)
 
@@ -20,14 +20,14 @@ From 2015 to 2024 I built enterprise software at SAP Concur, SAP SuccessFactors 
 
 `Python` `FastAPI` `LangGraph` `React` `TypeScript` `OpenAI` `MCP` `Docker`
 
-## More projects
+<h3><img src="assets/sign-projects.svg" width="480" alt="More projects"></h3>
 
-<a href="https://github.com/sujitha-rao/RAG-Eval"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rag-eval-dark.svg"><img src="assets/card-rag-eval-light.svg" width="410" alt="RAG-Eval. Tests how search method, chunking and reranking change RAG results. Recall@5 on climate reports, 38 questions."></picture></a>
-<a href="https://github.com/sujitha-rao/lost-found-demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-finn-dark.svg"><img src="assets/card-finn-light.svg" width="410" alt="Finn, airport lost and found. A chat agent that finds a lost item, checks the owner and books a pickup. Retell AI, Apps Script, Cal.com."></picture></a>
-<a href="https://github.com/sujitha-rao/Boarding-Pass-ReImagined/pull/13"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-factory-dark.svg"><img src="assets/card-factory-light.svg" width="410" alt="Issue-to-PR software factory. Coding agents turn a labelled GitHub issue into a pull request in a sandbox. GitHub Actions, Claude Code, Gemini CLI."></picture></a>
-<a href="https://colab.research.google.com/drive/1hGo34Du2HsN2XgvPEtTs7B4Uwakk5s1m?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-multi-agent-dark.svg"><img src="assets/card-multi-agent-light.svg" width="410" alt="Multi-agent assistant with RAG. A supervisor sends each question to the right specialist agent. LangChain, LlamaIndex, Claude, LangSmith."></picture></a>
-<a href="https://github.com/sujitha-rao/Agentic-AI-Router-and-Planning-Agents"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-router-dark.svg"><img src="assets/card-router-light.svg" width="410" alt="Router and planning agents. A course project adapted to Claude and improved through error analysis. Claude, BM25, Arize Phoenix."></picture></a>
-<a href="https://github.com/sujitha-rao/Enron-market-manipulation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-enron-dark.svg"><img src="assets/card-enron-light.svg" width="410" alt="Enron market manipulation. A 15-stage NLP pipeline, checked against FERC and DOJ records. Georgia Tech, team of four."></picture></a>
+<a href="https://github.com/sujitha-rao/RAG-Eval"><img src="assets/ticket-rag-eval.svg" width="410" alt="RAG-Eval. Tests how search method, chunking and reranking change RAG results. Python, Claude, Chroma, BM25."></a>
+<a href="https://github.com/sujitha-rao/lost-found-demo"><img src="assets/ticket-finn.svg" width="410" alt="Finn, airport lost and found. A chat agent that finds a lost item, checks the owner and books a pickup. Retell AI, Apps Script, Cal.com."></a>
+<a href="https://github.com/sujitha-rao/Boarding-Pass-ReImagined/pull/13"><img src="assets/ticket-factory.svg" width="410" alt="Issue-to-PR software factory. Coding agents turn a labelled GitHub issue into a pull request in a sandbox. GitHub Actions, Claude Code, Gemini CLI."></a>
+<a href="https://colab.research.google.com/drive/1hGo34Du2HsN2XgvPEtTs7B4Uwakk5s1m?usp=sharing"><img src="assets/ticket-multi-agent.svg" width="410" alt="Multi-agent assistant with RAG. Routes each question to an agent for email checks, web search or policy Q&amp;A. LangChain, LlamaIndex, Claude, LangSmith."></a>
+<a href="https://github.com/sujitha-rao/Agentic-AI-Router-and-Planning-Agents"><img src="assets/ticket-router.svg" width="410" alt="Router and planning agents. A course project adapted to Claude and improved through error analysis. Claude, BM25, Arize Phoenix."></a>
+<a href="https://github.com/sujitha-rao/Enron-market-manipulation"><img src="assets/ticket-enron.svg" width="410" alt="Enron market manipulation. A 15-stage NLP pipeline, checked against FERC and DOJ records. Georgia Tech, team of four."></a>
 
 **Try them:** [Finn live demo](https://sujitha-rao.github.io/lost-found-demo/) · [Boarding pass prototype](https://sujitha-rao.github.io/Boarding-Pass-ReImagined/) · [RAG-Eval experiments](https://github.com/sujitha-rao/RAG-Eval/blob/HEAD/EXPERIMENTS.md)
 
@@ -35,33 +35,24 @@ From 2015 to 2024 I built enterprise software at SAP Concur, SAP SuccessFactors 
 <summary><b>More Georgia Tech projects</b></summary>
 <br>
 
-- **[Boarding Pass Reimagined](https://github.com/sujitha-rao/Boarding-Pass-ReImagined)**: a boarding pass that adapts to each stage of the airport, shaped by three user surveys. [Live prototype](https://sujitha-rao.github.io/Boarding-Pass-ReImagined/)
+- **[Boarding Pass Reimagined](https://github.com/sujitha-rao/Boarding-Pass-ReImagined)**: a boarding pass that adapts to each stage of the airport, shaped by three user surveys.
 - **[Wikipedia toxicity analysis](https://github.com/sujitha-rao/Wikipedia-Toxicity-Analysis)**: how toxicity scores relate to identity mentions in 76,000 comments.
 - **[Instagram ad-targeting audit](https://github.com/sujitha-rao/Instagram-Data-Profile)**: how well 323 matched advertisers fit one real profile.
 
 </details>
 
-## Experience
+<h3><img src="assets/sign-experience.svg" width="480" alt="Experience"></h3>
 
-| Company | Dates | Highlights |
-|---|---|---|
-| **SAP Concur** | Aug 2022 – May 2024 | Reworked an AWS data pipeline to ingest 2M+ records an hour and improved subscription reliability by 40%. Deployed microservices with Docker, Kubernetes and Helm. |
-| **SAP SuccessFactors** | Mar 2020 – Jul 2022 | Extended Employee Central (payments, address validation, documents) on SAP BTP and S/4HANA using REST and OData APIs. |
-| **Unisys** | Jul 2015 – Mar 2020 | Cut production defects by 35% with JUnit and Mockito test frameworks. Led the OpenJDK integration and SSL certificate validation work. |
+<picture><source media="(max-width: 600px)" srcset="assets/log-concur-mobile.svg"><img src="assets/log-concur.svg" width="100%" alt="SAP Concur, Aug 2022 – May 2024. Reworked an AWS data pipeline and improved subscription reliability by 40%. Deployed microservices with Docker, Kubernetes and Helm. 2M+ records an hour."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/log-successfactors-mobile.svg"><img src="assets/log-successfactors.svg" width="100%" alt="SAP SuccessFactors, Mar 2020 – Jul 2022. Extended Employee Central (payments, address validation, documents) using REST and OData APIs. BTP and S/4HANA."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/log-unisys-mobile.svg"><img src="assets/log-unisys.svg" width="100%" alt="Unisys, Jul 2015 – Mar 2020. Built JUnit and Mockito test frameworks. Led the OpenJDK integration and SSL certificate validation work. 35% fewer defects."></picture>
 
-## Skills
+<h3><img src="assets/sign-skills.svg" width="480" alt="Skills"></h3>
 
-| Area | Tools |
-|---|---|
-| **Languages** | Java, Python, TypeScript, JavaScript, C++ |
-| **AI** | Claude, OpenAI, LangGraph, LangChain, LlamaIndex, CrewAI, MCP, LangSmith, Arize Phoenix |
-| **Backend and data** | Spring Boot, FastAPI, Kafka, Camel, Spark, MySQL, DynamoDB, SAP HANA |
-| **Cloud and DevOps** | AWS, Kubernetes, Docker, Helm, Terraform, GitHub Actions, Jenkins |
-| **SAP** | BTP, Cloud Foundry, Integration Suite, S/4HANA, SuccessFactors |
+<picture><source media="(max-width: 600px)" srcset="assets/suitcase-mobile.svg"><img src="assets/suitcase.svg" width="100%" alt="Languages: Java, Python, TypeScript, JavaScript, C++. AI: Claude, OpenAI, LangGraph, LangChain, LlamaIndex, CrewAI, MCP, LangSmith, Arize Phoenix. Backend and data: Spring Boot, FastAPI, Kafka, Camel, Spark, MySQL, DynamoDB, SAP HANA. Cloud and DevOps: AWS, Kubernetes, Docker, Helm, Terraform, GitHub Actions, Jenkins. SAP: BTP, Cloud Foundry, Integration Suite, S/4HANA, SuccessFactors."></picture>
 
-## Education and recognition
+<h3><img src="assets/sign-education.svg" width="480" alt="Education and awards"></h3>
 
-- **MS Computer Science**, Georgia Tech, expected Fall 2027
-- **BTech Computer Science**, Govt. Model Engineering College, India, GPA 3.9/4.0
-- **Certifications:** SAP Certified Solution Architect – SAP BTP (2026), IBM Certified AI Developer (2025), PagerDuty DevOps Professional (2025), DeepLearning.AI Gen AI for Software Development (2025)
-- **Awards:** Georgia Tech Spring 2026 Project Showcase winner, SAP Quarterly Thank Award (2022), SAP Covid Recognition (2021), Unisys Silver Recognition (2020), Unisys Unilight UStall winner (2019)
+<picture><source media="(max-width: 600px)" srcset="assets/stamps-mobile.svg"><img src="assets/stamps.svg" width="100%" alt="Education and certifications. Georgia Tech: MS Computer Science, Expected Fall 2027. Govt. Model Engineering College: BTech Computer Science, GPA 3.9 / 4.0. SAP: Certified Solution Architect, SAP BTP, 2026. IBM: Certified AI Developer, 2025. Pagerduty: DevOps Professional, 2025. Deeplearning.Ai: Gen AI for Software Dev, 2025."></picture>
+
+**Awards:** Georgia Tech Spring 2026 Project Showcase winner · SAP Quarterly Thank Award (2022) · SAP Covid Recognition (2021) · Unisys Silver Recognition (2020) · Unisys Unilight UStall winner (2019)
