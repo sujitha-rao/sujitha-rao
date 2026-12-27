@@ -4,11 +4,7 @@
 
 From 2015 to 2024 I built enterprise software at SAP Concur, SAP SuccessFactors and Unisys, including an AWS pipeline that ingests over 2 million records an hour. I'm now a part-time MS Computer Science student at Georgia Tech, based in Atlanta and open to new roles.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/sujitha-rao/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-2B7A68?style=flat-square)](https://sujitha-rao.github.io/Portfolio/)
-[![Email](https://img.shields.io/badge/Email-C5221F?style=flat-square)](mailto:sujitharao93@gmail.com)
-[![Credly](https://img.shields.io/badge/Certifications-B34700?style=flat-square)](https://www.credly.com/users/sujitha-suresh-rao)
-[![LeetCode](https://img.shields.io/badge/LeetCode-555555?style=flat-square)](https://leetcode.com/u/sujitharao93/)
+[LinkedIn](https://www.linkedin.com/in/sujitha-rao/) · [Portfolio](https://sujitha-rao.github.io/Portfolio/) · [Email](mailto:sujitharao93@gmail.com) · [Certifications](https://www.credly.com/users/sujitha-suresh-rao) · [LeetCode](https://leetcode.com/u/sujitharao93/)
 
 ## Featured project: Nora Knows
 
