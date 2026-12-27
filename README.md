@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" width="100%" alt="Boarding pass for Sujitha Suresh Rao, senior software engineer in Atlanta. From Java: enterprise systems at SAP and Unisys. To AI: agents and RAG systems. MS Computer Science at Georgia Tech, arriving Fall 2027. Status: open to new roles."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/boarding-pass-mobile.svg"><img src="assets/boarding-pass.svg" width="100%" alt="Boarding pass for Sujitha Suresh Rao, senior software engineer in Atlanta. From Java: enterprise systems at SAP and Unisys. To AI: agents and RAG systems. MS Computer Science at Georgia Tech, arriving Fall 2027. Status: open to new roles."></picture>
 
 I'm a senior software engineer who builds AI agents and RAG systems. From 2015 to 2024 I built enterprise software at SAP Concur, SAP SuccessFactors and Unisys. I'm now a part-time MS Computer Science student at Georgia Tech, based in Atlanta and **open to new roles**.
 
